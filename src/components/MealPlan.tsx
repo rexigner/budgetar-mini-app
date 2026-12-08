@@ -130,8 +130,10 @@ export function MealPlan() {
           <p className="text-xs text-muted">Белки (в день)</p>
           <p className="font-bold">
             {Math.round(
-              result.nutritionPerDay.reduce((sum, d) => sum + d.protein, 0) /
-                result.nutritionPerDay.length
+              result.nutritionPerDay.reduce(
+                (sum: number, d: { protein: number }) => sum + d.protein,
+                0
+              ) / result.nutritionPerDay.length
             )} г
           </p>
         </div>
@@ -139,8 +141,10 @@ export function MealPlan() {
           <p className="text-xs text-muted">Жиры (в день)</p>
           <p className="font-bold">
             {Math.round(
-              result.nutritionPerDay.reduce((sum, d) => sum + d.fat, 0) /
-                result.nutritionPerDay.length
+              result.nutritionPerDay.reduce(
+                (sum: number, d: { fat: number }) => sum + d.fat,
+                0
+              ) / result.nutritionPerDay.length
             )} г
           </p>
         </div>
@@ -148,8 +152,10 @@ export function MealPlan() {
           <p className="text-xs text-muted">Углеводы (в день)</p>
           <p className="font-bold">
             {Math.round(
-              result.nutritionPerDay.reduce((sum, d) => sum + d.carbs, 0) /
-                result.nutritionPerDay.length
+              result.nutritionPerDay.reduce(
+                (sum: number, d: { carbs: number }) => sum + d.carbs,
+                0
+              ) / result.nutritionPerDay.length
             )} г
           </p>
         </div>
@@ -157,8 +163,10 @@ export function MealPlan() {
           <p className="text-xs text-muted">Калории (в день)</p>
           <p className="font-bold">
             {Math.round(
-              result.nutritionPerDay.reduce((sum, d) => sum + d.calories, 0) /
-                result.nutritionPerDay.length
+              result.nutritionPerDay.reduce(
+                (sum: number, d: { calories: number }) => sum + d.calories,
+                0
+              ) / result.nutritionPerDay.length
             )} ккал
           </p>
         </div>
