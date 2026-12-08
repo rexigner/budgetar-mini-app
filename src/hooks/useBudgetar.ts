@@ -10,11 +10,14 @@ export function useBudgetar() {
   const [result, setResult] = useState<any>(null);
   const [loading, setLoading] = useState(false);
 
-  // Load saved state on init
+  // Load saved state on init and auto-generate plan for first-time users
   useEffect(() => {
     const saved = loadState();
     setState(saved);
     if (saved.plan.length > 0) {
+      computePlan(saved);
+    } else {
+      // Auto-generate plan on first launch so users see content immediately
       computePlan(saved);
     }
   }, []);
